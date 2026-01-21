@@ -1,0 +1,30 @@
+﻿@model B2FirstMVC.Models.Employee
+
+<h2>Edit Employee</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input type="hidden" asp-for="Id" />
+
+    <div class="mb-1">
+        <label>Name</label>
+        <input asp-for="Name" class="form-record" />
+    </div>
+
+    <div class="mb-1">
+        <label>Salary</label>
+        <input asp-for="Salary" class="form-record" />
+    </div>
+
+    <div class="mb-1">
+        
+    <div class="mb-1">
+        <label>Office_location</label>
+        <input asp-for="Office_location" class="form-record" />
+    </div>
+		<label>Address</label>
+		<input asp-for="Address" class="form-record" />
+	</div>
+
+    <button type="submit" class="btn btn-primary">Update</button>
+</form>

@@ -1,0 +1,45 @@
+﻿@model IEnumerable<B2FirstMVC.Models.Employee>
+
+<h2>Eemployee List</h2>
+
+
+<a asp-action="Insert" class="btn btn-primary">Add New Employee</a>
+
+
+<table border="1">
+	<thead>
+		<tr>
+			<th>Id</th>
+			<th>Name</th>
+			<th>Salary</th>
+			<th>Address</th>
+			<th>Office_location</th>
+
+		</tr>
+	</thead>
+	<tbody>
+		@foreach(var emp in Model)
+		{
+			<tr>
+				<td>@emp.Id</td>
+				<td>@emp.Name</td>
+				<td>@emp.Salary</td>
+				<td>@emp.Address</td>
+				<td>@emp.Office_location</td>
+				<td>
+				     <a asp-action="Edit" asp-route-Id="@emp.Id">Edit</a>
+				</td>
+				<td>
+					<a asp-action="Delete" asp-route-Id="@emp.Id"
+					onclick="return confirm('are you sure to delete this record?');">Delete</a>
+				</td>
+
+
+           </tr>
+
+		}
+
+
+	</tbody>
+
+</table>
